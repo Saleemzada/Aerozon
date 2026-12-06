@@ -1,19 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aerozon.com</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#e3e6e6}
 header{background:#131921;color:#fff}.top{background:#fff;padding:8px;display:flex;justify-content:space-between;align-items:center}
 .cb{background:#ff9900;padding:6px 12px;border-radius:5px;font-weight:bold;border:none}
 .sw{padding:8px}.sb{display:flex;height:35px}.si{flex:1;padding:0 8px;border:none}.sbtn{background:#febd69;border:none;padding:0 12px;font-weight:bold}
-.sn{background:#232f3e;color:#fff;padding:8px;display:flex;gap:12px;overflow-x:auto;font-size:13px}
-.hero{background:#003366;color:#fff;padding:15px;text-align:center}
-.cg{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}.cc,.box{background:#fff;padding:10px;border-radius:5px;margin-bottom:8px}
-.cban{padding:15px;color:#fff;font-weight:bold;text-align:center;border-radius:4px;margin-top:5px}
-.pr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cd{border:1px solid #ddd;padding:8px;border-radius:5px}
-.cd img{width:100%;height:90px;object-fit:cover;background:#ff9900}.btn,.bwa{background:#ffd814;border:none;padding:7px;width:100%;border-radius:15px;font-weight:bold;margin-top:5px}
-.bwa{background:#25D366;color:#fff;border-radius:5px}.bdark{background:#232f3e;color:#fff;padding:8px 14px;border:none;border-radius:5px}
-footer{background:#131921;color:#fff;text-align:center;padding:12px;font-size:11px}
-.mod{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99;justify-content:center;align-items:center;padding:10px}
-.mc{background:#fff;padding:15px;border-radius:8px;width:100%;max-width:360px;max-height:80vh;overflow:auto}
-.fg{margin-bottom:8px}.fg input,.fg select{width:100%;padding:7px;border:1px solid #999;border-radius:4px}
-.jc,.off,.ad{background:#fff3cd;padding:8px;margin:8px;border-radius:5px;display:none;font-size:12px}.off{background:#cc0c39;color:#fff;text-align:center;margin:0}
-.row{display:flex;justify-content:space-between;padding:5px;border-bottom:1px solid #eee;font-size:12px}.bsm{padding:3px 6px;color:#fff;border:none;border-radius:3px}
-</style>
+.sn{background:#232f3e;color:#fff;padding:8px;display:flex;gap:12px;font-size:13px}
+.hero{background:#003366;color:#fff;padding:18px;text-align:center}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+.cd{background:#fff;padding:10px;border-radius:5px}.btn{background:#ffd814;border:none;padding:7px;width:100%;border-radius:15px;font-weight:bold;margin-top:6px}
+footer{background:#131921;color:#fff;text-align:center;padding:12px;font-size:11px;margin-top:10px}
+</style></head><body>
+<header><div class="top"><b style="font-size:24px;color:#232f3e">Aero<span style="color:#f37021">zon</span></b>
+<button class="cb" onclick="alert('WhatsApp Order: 03020128212')">Cart (<span id="c">0</span>)</button></div>
+<div class="sw"><div class="sb"><input class="si" placeholder="Search Aerozon.com"><button class="sbtn">Go</button></div></div></header>
+<div class="sn"><span>All</span><span>Bajaur Special</span><span>Electronics</span><span>Fashion</span><span style="color:#febd69" onclick="if(prompt('Pass:')=='7860')alert('Admin Active!')">+ Admin</span></div>
+<div class="hero"><h3>Welcome to Aerozon Global Store</h3><p style="color:#ffd814;font-size:12px">Bajaur, Pakistan & Worldwide Delivery</p></div>
+<div class="pr">
+<div class="cd"><b>Pure Bajaur Sidr Honey</b><p style="color:#b12704;font-weight:bold">Rs. 3,500</p><button class="btn" onclick="ord('Bajaur Honey',3500)">Order on WhatsApp</button></div>
+<div class="cd"><b>Aerozon Smart Watch</b><p style="color:#b12704;font-weight:bold">Rs. 4,200</p><button class="btn" onclick="ord('Smart Watch',4200)">Order on WhatsApp</button></div>
+<div class="cd"><b>Running Sports Shoes</b><p style="color:#b12704;font-weight:bold">Rs. 2,800</p><button class="btn" onclick="ord('Sports Shoes',2800)">Order on WhatsApp</button></div>
+<div class="cd"><b>Bajaur Dry Fruits Mix</b><p style="color:#b12704;font-weight:bold">Rs. 2,500</p><button class="btn" onclick="ord('Dry Fruits',2500)">Order on WhatsApp</button></div>
+</div>
+<footer>WhatsApp: 03020128212 | JazzCash: 03029692315 (Saleemzada)<br>&copy; 2026 Aerozon.com</footer>
+<script>function ord(n,p){window.open('https://wa.me: '+n+' Rs.'+p)}</script>
+</body></html>
+  
