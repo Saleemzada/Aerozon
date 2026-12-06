@@ -1,42 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aerozon.com</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#e3e6e6;padding-bottom:30px}
-.off{background:#cc0c39;color:#fff;text-align:center;padding:6px;font-size:12px;font-weight:bold;display:none}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#e3e6e6;padding-bottom:20px}
+.off{background:#cc0c39;color:#fff;text-align:center;padding:5px;font-size:12px;font-weight:bold;display:none}
 header{background:#131921;color:#fff;position:sticky;top:0;z-index:99}
 .top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#fff}
-.cb{background:#ff9900;color:#111;padding:7px 12px;border-radius:6px;font-weight:bold;border:none;cursor:pointer}
+.cb{background:#ff9900;color:#111;padding:6px 12px;border-radius:6px;font-weight:bold;border:none}
 .sw{padding:8px 12px}.sb{display:flex;height:36px;border-radius:5px;overflow:hidden}
-.si{flex:1;border:none;padding:0 10px;outline:none}.sbtn{background:#febd69;border:none;padding:0 15px;font-weight:bold}
+.si{flex:1;border:none;padding:0 10px}.sbtn{background:#febd69;border:none;padding:0 14px;font-weight:bold}
 .sn{background:#232f3e;color:#fff;padding:8px 12px;display:flex;gap:14px;overflow-x:auto;font-size:13px}
-.hero{background:linear-gradient(#003366,#005b96 65%,#e3e6e6);color:#fff;padding:18px 15px 50px;text-align:center}
-.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;padding:0 12px;margin-top:-35px}
-.cc{background:#fff;padding:10px;border-radius:4px;cursor:pointer}
-.cban{height:60px;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:13px;margin-top:5px}
-.ad{margin:12px;background:#131921;color:#fff;padding:12px;border-radius:6px;text-align:center;border:2px dashed #ff9900;display:none}
-.box{background:#fff;padding:12px;border-radius:4px;margin:12px}
-.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:10px}
+.hero{background:linear-gradient(#003366,#005b96 65%,#e3e6e6);color:#fff;padding:16px 12px 45px;text-align:center}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px;margin-top:-35px}
+.cc{background:#fff;padding:8px;border-radius:4px}
+.cban{height:55px;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:12px;margin-top:4px}
+.ad{margin:10px 12px;background:#131921;color:#fff;padding:10px;border-radius:6px;text-align:center;border:2px dashed #ff9900;display:none}
+.box{background:#fff;padding:10px;border-radius:4px;margin:10px 12px}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .cd{border:1px solid #eee;padding:8px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between}
-.cd img{width:100%;height:110px;object-fit:cover;border-radius:4px;margin-bottom:5px}
-.btn{background:#ffd814;border:1px solid #fcd200;padding:7px;border-radius:20px;font-size:13px;width:100%;font-weight:bold;margin-top:6px;cursor:pointer}
-footer{background:#131921;color:#fff;text-align:center;padding:15px;font-size:12px}
-.mod{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:200;justify-content:center;align-items:center;padding:12px}
-.mc{background:#fff;padding:15px;border-radius:8px;width:100%;max-width:400px;max-height:88vh;overflow-y:auto}
-.fg{margin-bottom:8px}.fg input,.fg select{width:100%;padding:7px;border:1px solid #888;border-radius:4px}
-.jc{background:#fff3cd;padding:8px;border-radius:5px;font-size:12px;margin-bottom:8px;display:none;color:#856404}
-.bwa{background:#25D366;color:#fff;border:none;padding:10px;width:100%;border-radius:5px;font-weight:bold;margin-top:5px;cursor:pointer}
-.row{display:flex;justify-content:space-between;align-items:center;padding:6px;border:1px solid #eee;margin-bottom:5px;font-size:12px}
-.bsm{padding:4px 7px;border:none;border-radius:3px;color:#fff;font-size:11px;margin-left:3px}
+.cd img{width:100%;height:100px;object-fit:cover;border-radius:4px;margin-bottom:4px}
+.btn{background:#ffd814;border:1px solid #fcd200;padding:6px;border-radius:15px;font-size:12px;width:100%;font-weight:bold;margin-top:5px}
+footer{background:#131921;color:#fff;text-align:center;padding:12px;font-size:11px;margin-top:12px}
+.mod{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:200;justify-content:center;align-items:center;padding:10px}
+.mc{background:#fff;padding:14px;border-radius:8px;width:100%;max-width:380px;max-height:85vh;overflow-y:auto}
+.fg{margin-bottom:7px}.fg input,.fg select{width:100%;padding:7px;border:1px solid #888;border-radius:4px}
+.jc{background:#fff3cd;padding:7px;border-radius:4px;font-size:12px;margin-bottom:7px;display:none;color:#856404}
+.bwa{background:#25D366;color:#fff;border:none;padding:9px;width:100%;border-radius:5px;font-weight:bold;margin-top:4px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:5px;border:1px solid #eee;margin-bottom:4px;font-size:12px}
+.bsm{padding:3px 6px;border:none;border-radius:3px;color:#fff;font-size:11px;margin-left:2px}
 </style>
 </head>
 <body>
 <div class="off" id="offB"></div>
 <header>
 <div class="top">
-<svg width="160" height="44" viewBox="0 0 240 68" onclick="setC('all')">
+<svg width="155" height="42" viewBox="0 0 240 68" onclick="setC('all')">
 <path d="M55 24Q115 2 185 26" stroke="#0077c8" stroke-width="3.5" fill="none"/><path d="M75 18Q115 8 155 19" stroke="#0077c8" stroke-width="1.8" fill="none"/>
 <path d="M118 8Q108 16 104 24" stroke="#0077c8" stroke-width="1.8" fill="none"/><path d="M132 10Q138 17 142 25" stroke="#0077c8" stroke-width="1.8" fill="none"/>
 <text x="12" y="54" fill="#232f3e" font-weight="900" font-size="38">Aerozon</text>
@@ -47,23 +47,23 @@ footer{background:#131921;color:#fff;text-align:center;padding:15px;font-size:12
 <div class="sw"><div class="sb"><input class="si" id="q" placeholder="Search Aerozon.com" onkeyup="renP()"><button class="sbtn">Go</button></div></div>
 </header>
 <div class="sn" id="navC"></div>
-<div class="hero"><h2>Welcome to Aerozon Global Store</h2><p style="font-size:13px;color:#ffd814">Bajaur, Pakistan & Worldwide Delivery</p></div>
+<div class="hero"><h3>Welcome to Aerozon Global Store</h3><p style="font-size:12px;color:#ffd814">Bajaur, Pakistan & Worldwide Delivery</p></div>
 <div class="cg">
-<div class="cc" onclick="setC('Bajaur')"><h4>Bajaur Organics</h4><div class="cban" style="background:#f37021">Honey & Dry Fruits</div></div>
-<div class="cc" onclick="setC('Electronics')"><h4>Electronics</h4><div class="cban" style="background:#0077c8">Watches & Tech</div></div>
-<div class="cc" onclick="setC('Fashion')"><h4>Fashion Deals</h4><div class="cban" style="background:#232f3e">Shoes & Clothes</div></div>
-<div class="cc" onclick="sh('sM')"><h4>Seller Central</h4><div class="cban" style="background:#2e7d32">List Products</div></div>
+<div class="cc" onclick="setC('Bajaur')"><b>Bajaur Organics</b><div class="cban" style="background:#f37021">Honey & Dry Fruits</div></div>
+<div class="cc" onclick="setC('Electronics')"><b>Electronics</b><div class="cban" style="background:#0077c8">Watches & Tech</div></div>
+<div class="cc" onclick="setC('Fashion')"><b>Fashion Deals</b><div class="cban" style="background:#232f3e">Shoes & Clothes</div></div>
+<div class="cc" onclick="sh('sM')"><b>Seller Central</b><div class="cban" style="background:#2e7d32">List Products</div></div>
 </div>
-<div class="ad" id="adB" onclick="if(st.s.al)window.open(st.s.al)"><small style="color:#febd69">SPONSORED AD</small><h4 id="adT"></h4><p id="adD" style="font-size:12px"></p></div>
+<div class="ad" id="adB" onclick="if(st.s.al)window.open(st.s.al)"><small style="color:#febd69">SPONSORED AD</small><h4 id="adT"></h4><p id="adD" style="font-size:11px"></p></div>
 <div class="box"><h3>Featured Deals & Best Sellers</h3><div class="pr" id="pL"></div></div>
-<div class="box" style="text-align:center;border-top:3px solid #ff9900"><h4>Aerozon Seller Central</h4><p style="font-size:12px;color:#555;margin:5px 0">Sellers upload products; Admin approves before live.</p><button class="bwa" style="background:#232f3e;width:auto;padding:8px 16px" onclick="sh('sM')">Open Seller Dashboard</button></div>
+<div class="box" style="text-align:center;border-top:3px solid #ff9900"><h4>Aerozon Seller Central</h4><p style="font-size:12px;color:#555;margin:4px 0">Sellers upload products; Admin approves before live.</p><button class="bwa" style="background:#232f3e;width:auto;padding:8px 14px" onclick="sh('sM')">Open Seller Dashboard</button></div>
 <footer><p>WhatsApp: 03020128212 | JazzCash: 03029692315 (Saleemzada)</p><p>&copy; 2026 Aerozon.com | Founder: Saleemzada</p></footer>
 
 <div class="mod" id="cM"><div class="mc">
-<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Shopping Cart</h3><b onclick="hd('cM')" style="font-size:20px">X</b></div>
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Shopping Cart</h3><b onclick="hd('cM')" style="font-size:18px">X</b></div>
 <div id="cI" style="font-size:13px;margin-bottom:8px"></div>
 <div style="font-size:12px">Delivery Fee: Rs. <span id="dF">0</span></div>
-<div style="font-weight:bold;margin-bottom:10px">Total: Rs. <span id="cT">0</span></div>
+<div style="font-weight:bold;margin-bottom:8px">Total: Rs. <span id="cT">0</span></div>
 <div class="fg"><input id="uN" placeholder="Your Full Name"></div>
 <div class="fg"><input id="uA" placeholder="Address (e.g. Salarzai / Khar, Bajaur)"></div>
 <div class="fg"><select id="pM" onchange="tgJ()"></select></div>
@@ -72,7 +72,7 @@ footer{background:#131921;color:#fff;text-align:center;padding:15px;font-size:12
 </div></div>
 
 <div class="mod" id="sM"><div class="mc">
-<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Seller Central</h3><b onclick="hd('sM')" style="font-size:20px">X</b></div>
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Seller Central</h3><b onclick="hd('sM')" style="font-size:18px">X</b></div>
 <div class="fg"><input id="sS" placeholder="Shop Name"></div>
 <div class="fg"><input id="sP" placeholder="Seller WhatsApp"></div>
 <div class="fg"><input id="sT" placeholder="Product Title"></div>
@@ -83,25 +83,25 @@ footer{background:#131921;color:#fff;text-align:center;padding:15px;font-size:12
 </div></div>
 
 <div class="mod" id="aM"><div class="mc">
-<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Master Admin (7860)</h3><b onclick="hd('aM')" style="font-size:20px">X</b></div>
-<b>Pending Seller Approvals:</b><div id="pnL" style="margin:6px 0"></div><hr style="margin:8px 0">
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><h3>Master Admin (7860)</h3><b onclick="hd('aM')" style="font-size:18px">X</b></div>
+<b>Pending Seller Approvals:</b><div id="pnL" style="margin:5px 0"></div><hr style="margin:6px 0">
 <b>Add Direct Product:</b>
 <div class="fg"><input id="aT" placeholder="Title"></div>
 <div class="fg"><input type="number" id="aP" placeholder="Price"></div>
 <div class="fg"><select id="aC"></select></div>
 <div class="fg"><input type="file" id="aI" accept="image/*"></div>
-<button class="bwa" style="background:#131921" onclick="addD()">Publish Live</button><hr style="margin:8px 0">
+<button class="bwa" style="background:#131921" onclick="addD()">Publish Live</button><hr style="margin:6px 0">
 <b>Cash & Menu Options:</b>
 <div class="fg"><label><input type="checkbox" id="cC" style="width:auto"> COD</label> <label><input type="checkbox" id="cJ" style="width:auto"> JazzCash</label></div>
 <div class="fg"><input type="number" id="iF" placeholder="Delivery Fee (Rs.)"></div>
 <div class="fg"><input id="nC" placeholder="Add New Category"></div>
-<button class="bwa" style="background:#0077c8" onclick="svS()">Save Cash & Category</button><hr style="margin:8px 0">
+<button class="bwa" style="background:#0077c8" onclick="svS()">Save Cash & Category</button><hr style="margin:6px 0">
 <b>Offers & Ads Banner:</b>
 <div class="fg"><input id="iO" placeholder="Top Offer Strip Text"></div>
 <div class="fg"><input id="iAT" placeholder="Ad Banner Title"></div>
 <div class="fg"><input id="iAD" placeholder="Ad Description"></div>
 <div class="fg"><input id="iAL" placeholder="Ad Link (https://...)"></div>
-<button class="bwa" style="background:#f37021" onclick="svA()">Update Offers & Ads</button><hr style="margin:8px 0">
+<button class="bwa" style="background:#f37021" onclick="svA()">Update Offers & Ads</button><hr style="margin:6px 0">
 <b>Live Products:</b><div id="lvL" style="margin-top:5px"></div>
 </div></div>
 
@@ -114,8 +114,8 @@ let def={c:["Bajaur","Electronics","Fashion"],s:{cod:1,jc:1,f:0,o:"",at:"",ad:""
 {n:"Men's Running Sports Shoes",p:2800,c:"Fashion",s:"Aerozon",st:"ok",i:mkI("Sports Shoes","#232f3e")},
 {n:"Special Bajaur Dry Fruits Mix",p:2500,c:"Bajaur",s:"Aerozon",st:"ok",i:mkI("Dry Fruits","#2e7d32")}
 ]};
-let st=JSON.parse(localStorage.getItem('az6'))||def;
-function sv(){localStorage.setItem('az6',JSON.stringify(st));init();}
+let st=JSON.parse(localStorage.getItem('az7'))||def;
+function sv(){localStorage.setItem('az7',JSON.stringify(st));init();}
 function init(){
 let nh=`<span onclick="setC('all')">All</span>`,oh="";
 st.c.forEach(c=>{nh+=`<span onclick="setC('${c}')">${c}</span>`;oh+=`<option value="${c}">${c}</option>`;});
