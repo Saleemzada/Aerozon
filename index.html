@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aerozon.com | Spend Less. Smile More.</title>
+<title>Aerozon.com | Global Marketplace & Seller Central</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#e3e6e6;color:#0f1111;padding-bottom:30px}
+.offer-strip{background:#cc0c39;color:#fff;text-align:center;padding:6px 10px;font-size:12px;font-weight:bold;display:none}
 header{background:#131921;color:#fff;position:sticky;top:0;z-index:100}
 .nav-top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#fff}
 .cart-box{background:#ff9900;color:#111;padding:7px 13px;border-radius:6px;font-weight:bold;font-size:14px;cursor:pointer;border:none}
@@ -14,7 +15,7 @@ header{background:#131921;color:#fff;position:sticky;top:0;z-index:100}
 .search-bar{display:flex;width:100%;height:40px;border-radius:6px;overflow:hidden}
 .search-input{flex:1;border:none;padding:0 10px;font-size:15px;outline:none}
 .search-btn{background:#febd69;border:none;padding:0 16px;font-weight:bold;font-size:15px;cursor:pointer;color:#111}
-.sub-nav{background:#232f3e;color:#fff;padding:8px 12px;display:flex;gap:15px;overflow-x:auto;white-space:nowrap;font-size:13px}
+.sub-nav{background:#232f3e;color:#fff;padding:8px 12px;display:flex;gap:14px;overflow-x:auto;white-space:nowrap;font-size:13px}
 .sub-nav span{cursor:pointer}
 .loc-bar{background:#37475a;color:#fff;padding:7px 12px;font-size:12px}
 .hero{background:linear-gradient(to bottom,#003366 0%,#005b96 65%,#e3e6e6 100%);color:#fff;padding:22px 15px 65px 15px;text-align:center}
@@ -23,37 +24,45 @@ header{background:#131921;color:#fff;position:sticky;top:0;z-index:100}
 .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:0 12px;margin-top:-50px;max-width:1200px;margin-left:auto;margin-right:auto}
 .cat-card{background:#fff;padding:12px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,0.12);cursor:pointer}
 .cat-card h3{font-size:15px;margin-bottom:6px}
-.cat-card img{width:100%;height:95px;object-fit:cover;margin-bottom:6px;border-radius:2px}
+.cat-banner{height:80px;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:14px;margin-bottom:6px;text-align:center;padding:5px}
 .cat-card span{color:#007185;font-size:12px;font-weight:bold}
+.ad-box{max-width:1176px;margin:15px auto 0 auto;background:linear-gradient(90deg,#131921,#232f3e);color:#fff;padding:14px;border-radius:6px;text-align:center;border:2px dashed #ff9900;display:none;cursor:pointer}
 .main-wrap{max-width:1200px;margin:15px auto;padding:0 12px}
 .section-box{background:#fff;padding:14px;border-radius:4px;margin-bottom:15px}
 .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin-top:10px}
-.p-card{border:1px solid #eee;padding:10px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between}
+.p-card{border:1px solid #eee;padding:10px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;background:#fff}
 .p-card img{width:100%;height:125px;object-fit:cover;border-radius:4px;margin-bottom:6px;background:#f7f8f8}
-.deal-badge{background:#cc0c39;color:#fff;font-size:11px;font-weight:bold;padding:2px 6px;border-radius:2px;display:inline-block;margin-bottom:4px}
-.p-title{font-size:14px;margin-bottom:4px}
+.deal-badge{background:#cc0c39;color:#fff;font-size:10px;font-weight:bold;padding:2px 6px;border-radius:2px;display:inline-block;margin-bottom:4px}
+.seller-tag{font-size:11px;color:#565959;margin-bottom:3px}
+.p-title{font-size:14px;margin-bottom:4px;font-weight:bold}
 .p-rating{color:#ffa41c;font-size:12px;margin-bottom:4px}
 .p-price{font-size:17px;font-weight:bold;color:#0f1111}
 .p-old{font-size:12px;color:#565959;text-decoration:line-through;margin-bottom:5px}
-.prime-tag{color:#00a8e1;font-weight:bold;font-size:12px;margin-bottom:8px}
-.prime-tag b{color:#ff9900}
-.btn-amz{background:#ffd814;border:1px solid #fcd200;padding:8px;border-radius:20px;font-size:13px;cursor:pointer;width:100%;font-weight:bold}
+.btn-amz{background:#ffd814;border:1px solid #fcd200;padding:8px;border-radius:20px;font-size:13px;cursor:pointer;width:100%;font-weight:bold;margin-top:6px}
 .seller-strip{background:#fff;padding:16px;text-align:center;border-radius:4px;border-top:3px solid #ff9900}
 .btn-dark{background:#232f3e;color:#fff;padding:10px 18px;border:none;border-radius:4px;font-size:13px;cursor:pointer;margin-top:8px}
 footer{background:#131921;color:#fff;text-align:center;padding:18px 10px;font-size:12px;margin-top:15px}
-.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.65);z-index:200;justify-content:center;align-items:center;padding:15px}
-.modal-content{background:#fff;padding:18px;border-radius:8px;width:100%;max-width:400px;max-height:90vh;overflow-y:auto}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:200;justify-content:center;align-items:center;padding:12px}
+.modal-content{background:#fff;padding:16px;border-radius:8px;width:100%;max-width:420px;max-height:90vh;overflow-y:auto}
 .form-group{margin-bottom:10px}
-.form-group label{display:block;font-size:13px;margin-bottom:4px;font-weight:bold}
-.form-group input,.form-group select{width:100%;padding:8px;border:1px solid #888;border-radius:4px}
+.form-group label{display:block;font-size:12px;margin-bottom:3px;font-weight:bold}
+.form-group input,.form-group select{width:100%;padding:8px;border:1px solid #888;border-radius:4px;font-size:14px}
 .jc-box{background:#fff3cd;border:1px solid #ffeeba;padding:10px;border-radius:6px;font-size:13px;margin-bottom:10px;display:none;color:#856404}
-.btn-wa{background:#25D366;color:#fff;border:none;padding:12px;width:100%;border-radius:6px;font-size:15px;font-weight:bold;cursor:pointer;margin-top:8px}
+.btn-wa{background:#25D366;color:#fff;border:none;padding:11px;width:100%;border-radius:6px;font-size:14px;font-weight:bold;cursor:pointer;margin-top:6px}
+.admin-tabs{display:flex;gap:5px;margin-bottom:12px;border-bottom:1px solid #ddd;padding-bottom:8px;overflow-x:auto}
+.tab-btn{padding:6px 10px;border:none;background:#eee;border-radius:4px;font-size:12px;font-weight:bold;cursor:pointer}
+.tab-btn.active{background:#131921;color:#fff}
+.admin-sec{display:none}
+.admin-sec.active{display:block}
+.list-row{display:flex;justify-content:space-between;align-items:center;padding:8px;border:1px solid #eee;margin-bottom:6px;border-radius:4px;font-size:12px}
+.btn-sm{padding:4px 8px;border:none;border-radius:3px;color:#fff;cursor:pointer;font-size:11px;margin-left:4px}
 </style>
 </head>
 <body>
+<div class="offer-strip" id="topOfferBar"></div>
 <header>
 <div class="nav-top">
-<svg width="165" height="45" viewBox="0 0 240 68" xmlns="http://w3.org" onclick="setCat('all')">
+<svg width="165" height="45" viewBox="0 0 240 68" xmlns="http://w3.org" onclick="setCat('all')" style="cursor:pointer">
 <path d="M 55 24 Q 115 2 185 26" stroke="#0077c8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
 <path d="M 75 18 Q 115 8 155 19" stroke="#0077c8" stroke-width="1.8" fill="none"/>
 <path d="M 118 8 Q 108 16 104 24" stroke="#0077c8" stroke-width="1.8" fill="none"/>
@@ -66,50 +75,45 @@ footer{background:#131921;color:#fff;text-align:center;padding:18px 10px;font-si
 </div>
 <div class="search-bar-wrap"><div class="search-bar"><input type="text" class="search-input" id="searchInput" placeholder="Search Aerozon.com" onkeyup="renderProducts()"><button class="search-btn" onclick="renderProducts()">Go</button></div></div>
 </header>
-<div class="sub-nav"><span onclick="setCat('all')">All</span><span onclick="setCat('Bajaur')">Bajaur Special</span><span onclick="setCat('Electronics')">Electronics</span><span onclick="setCat('Fashion')">Fashion</span><span onclick="openSeller()">Sell</span><span onclick="openAdmin()" style="color:#febd69;font-weight:bold">+ Admin</span></div>
+
+<div class="sub-nav" id="navCategories"></div>
 <div class="loc-bar">Deliver to <b>Bajaur, Pakistan & Worldwide</b></div>
 <div class="hero"><h1>Welcome to Aerozon Global Store</h1><p>Fast Delivery Across Bajaur & Worldwide</p></div>
+
 <div class="cat-grid">
-<div class="cat-card" onclick="setCat('Bajaur')"><h3>Bajaur Organics</h3><img src="https://placehold.co"><span>Shop now</span></div>
-<div class="cat-card" onclick="setCat('Electronics')"><h3>Electronics</h3><img src="https://placehold.co"><span>See more</span></div>
-<div class="cat-card" onclick="setCat('Fashion')"><h3>Fashion Deals</h3><img src="https://placehold.co"><span>Explore now</span></div>
-<div class="cat-card" onclick="openSeller()"><h3>Sell Globally</h3><img src="https://placehold.co"><span>Register now</span></div>
+<div class="cat-card" onclick="setCat('Bajaur')"><h3>Bajaur Organics</h3><div class="cat-banner" style="background:linear-gradient(135deg,#f37021,#ff9900)">Pure Honey & Dry Fruits</div><span>Shop now</span></div>
+<div class="cat-card" onclick="setCat('Electronics')"><h3>Electronics</h3><div class="cat-banner" style="background:linear-gradient(135deg,#004e92,#0077c8)">Smart Watches & Tech</div><span>See more</span></div>
+<div class="cat-card" onclick="setCat('Fashion')"><h3>Fashion Deals</h3><div class="cat-banner" style="background:linear-gradient(135deg,#232f3e,#37475a)">Shoes, Clothes & Style</div><span>Explore now</span></div>
+<div class="cat-card" onclick="openSeller()"><h3>Seller Central</h3><div class="cat-banner" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">List Your Products</div><span>Start selling</span></div>
 </div>
+
+<div class="ad-box" id="adBannerBox" onclick="clickAd()">
+<small style="color:#febd69">SPONSORED AD</small>
+<h3 id="adTitleText" style="margin:4px 0"></h3>
+<p id="adDescText" style="font-size:12px;color:#ddd"></p>
+</div>
+
 <div class="main-wrap">
 <div class="section-box"><h2>Featured Deals & Best Sellers</h2><div class="products" id="productList"></div></div>
-<div class="seller-strip"><h3>Start Selling on Aerozon Today</h3><p style="font-size:13px;color:#555;margin-top:4px">Reach customers in Bajaur & around the world.</p><button class="btn-dark" onclick="openSeller()">Become an Aerozon Seller</button></div>
+<div class="seller-strip"><h3>Aerozon Seller Central</h3><p style="font-size:13px;color:#555;margin-top:4px">Sellers can upload products anytime. Admin approves before going live.</p><button class="btn-dark" onclick="openSeller()">Open Seller Dashboard</button></div>
 </div>
+
 <footer><p>WhatsApp Support: 03020128212 | JazzCash: 03029692315 (Saleemzada)</p><p style="margin-top:5px">&copy; 2026 Aerozon.com | Founded by Saleemzada</p></footer>
 
+<!-- Cart Modal -->
 <div class="modal" id="cartModal"><div class="modal-content">
 <div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Shopping Cart</h3><b onclick="closeModal('cartModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
 <div id="cartItems" style="margin-bottom:10px;font-size:14px"></div>
-<div style="font-weight:bold;margin-bottom:12px">Subtotal: Rs. <span id="cartTotal">0</span></div>
+<div style="font-size:13px;color:#555;margin-bottom:4px">Delivery Fee: Rs. <span id="delFeeText">0</span></div>
+<div style="font-weight:bold;margin-bottom:12px;font-size:16px">Total Bill: Rs. <span id="cartTotal">0</span></div>
 <div class="form-group"><label>Full Name:</label><input type="text" id="custName"></div>
 <div class="form-group"><label>Address (Tehsil / City):</label><input type="text" id="custAddress" placeholder="e.g. Salarzai / Khar, Bajaur"></div>
-<div class="form-group"><label>Payment Method:</label><select id="payMethod" onchange="toggleJC()"><option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option><option value="JazzCash">JazzCash (Online Transfer)</option></select></div>
+<div class="form-group"><label>Payment Method:</label><select id="payMethod" onchange="toggleJC()"></select></div>
 <div class="jc-box" id="jcInfo"><b>JazzCash Account:</b><br>Name: <b>Saleemzada</b><br>Number: <b>03029692315</b><br><small>Send payment & share screenshot on WhatsApp.</small></div>
 <button class="btn-wa" onclick="placeOrder()">Checkout on WhatsApp</button>
 </div></div>
 
+<!-- Seller Central Modal (Sellers can upload products for Admin Approval) -->
 <div class="modal" id="sellerModal"><div class="modal-content">
-<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Seller Central</h3><b onclick="closeModal('sellerModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
-<div class="form-group"><label>Shop Name:</label><input type="text" id="shopName"></div>
-<div class="form-group"><label>City & Country:</label><input type="text" id="shopCity"></div>
-<button class="btn-wa" onclick="registerSeller()">Register on WhatsApp</button>
-</div></div>
-
-<div class="modal" id="adminModal"><div class="modal-content">
-<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Admin Control</h3><b onclick="closeModal('adminModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
-<div class="form-group"><label>Product Title:</label><input type="text" id="pName"></div>
-<div class="form-group"><label>Price (Rs.):</label><input type="number" id="pPrice"></div>
-<div class="form-group"><label>Category:</label><select id="pCat"><option value="Bajaur">Bajaur Special</option><option value="Electronics">Electronics</option><option value="Fashion">Fashion</option></select></div>
-<div class="form-group"><label>Product Photo:</label><input type="file" id="pImg" accept="image/*"></div>
-<button class="btn-wa" style="background:#131921" onclick="addNewProduct()">Publish Product Live</button>
-</div></div>
-
-<script>
-const adminWhatsApp="923020128212";let currentCat="all",cart=[];
-let defaultProducts=[
-{name:"Pure Bajaur Sidr Honey (1 Kg)",price:3500,old:4200,cat:"Bajaur",img:"https://placehold.co"},
+<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Aerozon Seller Central</h3><b onclick="closeModal('sellerModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
     
