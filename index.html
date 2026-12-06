@@ -1,114 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aerozon - Global & Local Marketplace</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
-        body { background-color: #f3f3f3; }
-        header { background-color: #131921; color: white; padding: 12px 15px; position: sticky; top: 0; z-index: 100; }
-        .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-        .logo { font-size: 24px; font-weight: bold; color: #ffffff; letter-spacing: 1px; }
-        .logo span { color: #ff9900; }
-        .location { font-size: 12px; color: #cccccc; }
-        .search-box { display: flex; width: 100%; }
-        .search-box input { width: 100%; padding: 10px; border: none; border-radius: 5px 0 0 5px; font-size: 15px; outline: none; }
-        .search-box button { background-color: #febd69; border: none; padding: 10px 15px; border-radius: 0 5px 5px 0; font-weight: bold; cursor: pointer; }
-        .sub-nav { background-color: #232f3e; color: white; padding: 8px 15px; font-size: 13px; display: flex; gap: 15px; overflow-x: auto; white-space: nowrap; }
-        .banner { background: linear-gradient(135deg, #004e92, #000428); color: white; padding: 25px 15px; text-align: center; }
-        .banner h1 { font-size: 22px; margin-bottom: 8px; }
-        .banner p { font-size: 14px; color: #e0e0e0; }
-        .container { padding: 15px; max-width: 1200px; margin: auto; }
-        .section-title { font-size: 18px; font-weight: bold; margin-bottom: 12px; color: #111; }
-        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; }
-        .card { background: white; padding: 12px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); display: flex; flex-direction: column; justify-content: space-between; }
-        .card img { width: 100%; height: 140px; object-fit: cover; border-radius: 5px; margin-bottom: 8px; background: #eee; }
-        .card h3 { font-size: 14px; color: #0F1111; margin-bottom: 5px; }
-        .rating { color: #ffa41c; font-size: 13px; margin-bottom: 5px; }
-        .price { font-size: 16px; font-weight: bold; color: #B12704; margin-bottom: 8px; }
-        .btn-order { background-color: #ffd814; border: 1px solid #fcd200; padding: 8px; border-radius: 20px; text-align: center; font-size: 13px; font-weight: bold; color: #0F1111; text-decoration: none; display: block; }
-        .seller-box { background: white; margin: 15px; padding: 15px; border-radius: 8px; text-align: center; border-left: 5px solid #ff9900; }
-        .seller-box h2 { font-size: 16px; margin-bottom: 5px; }
-        .seller-box p { font-size: 13px; color: #555; margin-bottom: 10px; }
-        .btn-seller { background: #232f3e; color: white; padding: 8px 16px; border-radius: 5px; text-decoration: none; font-size: 13px; display: inline-block; }
-        footer { background: #131921; color: #ddd; text-align: center; padding: 20px 10px; font-size: 12px; margin-top: 20px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aerozon.com | Spend Less. Smile More.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#e3e6e6;color:#0f1111;padding-bottom:30px}
+header{background:#131921;color:#fff;position:sticky;top:0;z-index:100}
+.nav-top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#fff}
+.cart-box{background:#ff9900;color:#111;padding:7px 13px;border-radius:6px;font-weight:bold;font-size:14px;cursor:pointer;border:none}
+.search-bar-wrap{background:#131921;padding:8px 12px}
+.search-bar{display:flex;width:100%;height:40px;border-radius:6px;overflow:hidden}
+.search-input{flex:1;border:none;padding:0 10px;font-size:15px;outline:none}
+.search-btn{background:#febd69;border:none;padding:0 16px;font-weight:bold;font-size:15px;cursor:pointer;color:#111}
+.sub-nav{background:#232f3e;color:#fff;padding:8px 12px;display:flex;gap:15px;overflow-x:auto;white-space:nowrap;font-size:13px}
+.sub-nav span{cursor:pointer}
+.loc-bar{background:#37475a;color:#fff;padding:7px 12px;font-size:12px}
+.hero{background:linear-gradient(to bottom,#003366 0%,#005b96 65%,#e3e6e6 100%);color:#fff;padding:22px 15px 65px 15px;text-align:center}
+.hero h1{font-size:21px;margin-bottom:5px}
+.hero p{font-size:13px;color:#ffd814;font-weight:bold}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;padding:0 12px;margin-top:-50px;max-width:1200px;margin-left:auto;margin-right:auto}
+.cat-card{background:#fff;padding:12px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,0.12);cursor:pointer}
+.cat-card h3{font-size:15px;margin-bottom:6px}
+.cat-card img{width:100%;height:95px;object-fit:cover;margin-bottom:6px;border-radius:2px}
+.cat-card span{color:#007185;font-size:12px;font-weight:bold}
+.main-wrap{max-width:1200px;margin:15px auto;padding:0 12px}
+.section-box{background:#fff;padding:14px;border-radius:4px;margin-bottom:15px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin-top:10px}
+.p-card{border:1px solid #eee;padding:10px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between}
+.p-card img{width:100%;height:125px;object-fit:cover;border-radius:4px;margin-bottom:6px;background:#f7f8f8}
+.deal-badge{background:#cc0c39;color:#fff;font-size:11px;font-weight:bold;padding:2px 6px;border-radius:2px;display:inline-block;margin-bottom:4px}
+.p-title{font-size:14px;margin-bottom:4px}
+.p-rating{color:#ffa41c;font-size:12px;margin-bottom:4px}
+.p-price{font-size:17px;font-weight:bold;color:#0f1111}
+.p-old{font-size:12px;color:#565959;text-decoration:line-through;margin-bottom:5px}
+.prime-tag{color:#00a8e1;font-weight:bold;font-size:12px;margin-bottom:8px}
+.prime-tag b{color:#ff9900}
+.btn-amz{background:#ffd814;border:1px solid #fcd200;padding:8px;border-radius:20px;font-size:13px;cursor:pointer;width:100%;font-weight:bold}
+.seller-strip{background:#fff;padding:16px;text-align:center;border-radius:4px;border-top:3px solid #ff9900}
+.btn-dark{background:#232f3e;color:#fff;padding:10px 18px;border:none;border-radius:4px;font-size:13px;cursor:pointer;margin-top:8px}
+footer{background:#131921;color:#fff;text-align:center;padding:18px 10px;font-size:12px;margin-top:15px}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.65);z-index:200;justify-content:center;align-items:center;padding:15px}
+.modal-content{background:#fff;padding:18px;border-radius:8px;width:100%;max-width:400px;max-height:90vh;overflow-y:auto}
+.form-group{margin-bottom:10px}
+.form-group label{display:block;font-size:13px;margin-bottom:4px;font-weight:bold}
+.form-group input,.form-group select{width:100%;padding:8px;border:1px solid #888;border-radius:4px}
+.jc-box{background:#fff3cd;border:1px solid #ffeeba;padding:10px;border-radius:6px;font-size:13px;margin-bottom:10px;display:none;color:#856404}
+.btn-wa{background:#25D366;color:#fff;border:none;padding:12px;width:100%;border-radius:6px;font-size:15px;font-weight:bold;cursor:pointer;margin-top:8px}
+</style>
 </head>
 <body>
-    <header>
-        <div class="top-bar">
-            <div class="logo">Aero<span>zon</span></div>
-            <div class="location">Deliver to Bajaur & Worldwide</div>
-        </div>
-        <div class="search-box">
-            <input type="text" id="searchInput" placeholder="Search Aerozon products..." onkeyup="searchProducts()">
-            <button onclick="searchProducts()">Search</button>
-        </div>
-    </header>
-    <div class="sub-nav">
-        <span>All Categories</span>
-        <span>Today's Deals</span>
-        <span>Bajaur Special</span>
-        <span>Electronics</span>
-        <span>Fashion</span>
-        <span>Sell on Aerozon</span>
-    </div>
-    <div class="banner">
-        <h1>Welcome to Aerozon</h1>
-        <p>Fast Delivery Across Bajaur, Pakistan & The World</p>
-    </div>
-    <div class="container">
-        <div class="section-title">Featured Products</div>
-        <div class="products" id="productList">
-            <div class="card">
-                <img src="https://unsplash.com" alt="Honey">
-                <h3>Pure Bajaur Sidr Honey (1 Kg)</h3>
-                <div class="rating">★★★★★ (124)</div>
-                <div class="price">Rs. 3,500</div>
-                <a href="https://wa.me" class="btn-order">Order Now</a>
-            </div>
-            <div class="card">
-                <img src="https://unsplash.com" alt="Smart Watch">
-                <h3>Aerozon Pro Smart Watch</h3>
-                <div class="rating">★★★★☆ (89)</div>
-                <div class="price">Rs. 4,200</div>
-                <a href="https://wa.me" class="btn-order">Order Now</a>
-            </div>
-            <div class="card">
-                <img src="https://unsplash.com" alt="Shoes">
-                <h3>Men's Running Sports Shoes</h3>
-                <div class="rating">★★★★★ (210)</div>
-                <div class="price">Rs. 2,800</div>
-                <a href="https://wa.me" class="btn-order">Order Now</a>
-            </div>
-            <div class="card">
-                <img src="https://unsplash.com" alt="Headphones">
-                <h3>Wireless Noise Cancelling Headphones</h3>
-                <div class="rating">★★★★☆ (65)</div>
-                <div class="price">Rs. 3,100</div>
-                <a href="https://wa.me" class="btn-order">Order Now</a>
-            </div>
-        </div>
-    </div>
-    <div class="seller-box">
-        <h2>Want to sell your products on Aerozon?</h2>
-        <p>Join thousands of sellers from Bajaur and across the globe.</p>
-        <a href="#" class="btn-seller">Become a Seller</a>
-    </div>
-    <footer>
-        <p>&copy; 2026 Aerozon.com - All Rights Reserved.</p>
-        <p>Founded by Saleemzada | Global E-Commerce Platform</p>
-    </footer>
-    <script>
-        function searchProducts() {
-            let input = document.getElementById('searchInput').value.toLowerCase();
-            let cards = document.getElementsByClassName('card');
-            for (let i = 0; i < cards.length; i++) {
-                let title = cards[i].getElementsByTagName('h3')[0].innerText.toLowerCase();
-                cards[i].style.display = title.includes(input) ? "" : "none";
-            }
-        }
-    </script>
-</body>
-</html>
+<header>
+<div class="nav-top">
+<svg width="165" height="45" viewBox="0 0 240 68" xmlns="http://w3.org" onclick="setCat('all')">
+<path d="M 55 24 Q 115 2 185 26" stroke="#0077c8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M 75 18 Q 115 8 155 19" stroke="#0077c8" stroke-width="1.8" fill="none"/>
+<path d="M 118 8 Q 108 16 104 24" stroke="#0077c8" stroke-width="1.8" fill="none"/>
+<path d="M 132 10 Q 138 17 142 25" stroke="#0077c8" stroke-width="1.8" fill="none"/>
+<text x="12" y="54" fill="#232f3e" font-family="Arial,sans-serif" font-weight="900" font-size="38">Aerozon</text>
+<path d="M 8 56 Q 45 28 118 27" stroke="#f37021" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+<polygon points="114,19 132,27 115,36" fill="#f37021"/>
+</svg>
+<button class="cart-box" onclick="openCart()">Cart (<span id="cartCount">0</span>)</button>
+</div>
+<div class="search-bar-wrap"><div class="search-bar"><input type="text" class="search-input" id="searchInput" placeholder="Search Aerozon.com" onkeyup="renderProducts()"><button class="search-btn" onclick="renderProducts()">Go</button></div></div>
+</header>
+<div class="sub-nav"><span onclick="setCat('all')">All</span><span onclick="setCat('Bajaur')">Bajaur Special</span><span onclick="setCat('Electronics')">Electronics</span><span onclick="setCat('Fashion')">Fashion</span><span onclick="openSeller()">Sell</span><span onclick="openAdmin()" style="color:#febd69;font-weight:bold">+ Admin</span></div>
+<div class="loc-bar">Deliver to <b>Bajaur, Pakistan & Worldwide</b></div>
+<div class="hero"><h1>Welcome to Aerozon Global Store</h1><p>Fast Delivery Across Bajaur & Worldwide</p></div>
+<div class="cat-grid">
+<div class="cat-card" onclick="setCat('Bajaur')"><h3>Bajaur Organics</h3><img src="https://placehold.co"><span>Shop now</span></div>
+<div class="cat-card" onclick="setCat('Electronics')"><h3>Electronics</h3><img src="https://placehold.co"><span>See more</span></div>
+<div class="cat-card" onclick="setCat('Fashion')"><h3>Fashion Deals</h3><img src="https://placehold.co"><span>Explore now</span></div>
+<div class="cat-card" onclick="openSeller()"><h3>Sell Globally</h3><img src="https://placehold.co"><span>Register now</span></div>
+</div>
+<div class="main-wrap">
+<div class="section-box"><h2>Featured Deals & Best Sellers</h2><div class="products" id="productList"></div></div>
+<div class="seller-strip"><h3>Start Selling on Aerozon Today</h3><p style="font-size:13px;color:#555;margin-top:4px">Reach customers in Bajaur & around the world.</p><button class="btn-dark" onclick="openSeller()">Become an Aerozon Seller</button></div>
+</div>
+<footer><p>WhatsApp Support: 03020128212 | JazzCash: 03029692315 (Saleemzada)</p><p style="margin-top:5px">&copy; 2026 Aerozon.com | Founded by Saleemzada</p></footer>
+
+<div class="modal" id="cartModal"><div class="modal-content">
+<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Shopping Cart</h3><b onclick="closeModal('cartModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
+<div id="cartItems" style="margin-bottom:10px;font-size:14px"></div>
+<div style="font-weight:bold;margin-bottom:12px">Subtotal: Rs. <span id="cartTotal">0</span></div>
+<div class="form-group"><label>Full Name:</label><input type="text" id="custName"></div>
+<div class="form-group"><label>Address (Tehsil / City):</label><input type="text" id="custAddress" placeholder="e.g. Salarzai / Khar, Bajaur"></div>
+<div class="form-group"><label>Payment Method:</label><select id="payMethod" onchange="toggleJC()"><option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option><option value="JazzCash">JazzCash (Online Transfer)</option></select></div>
+<div class="jc-box" id="jcInfo"><b>JazzCash Account:</b><br>Name: <b>Saleemzada</b><br>Number: <b>03029692315</b><br><small>Send payment & share screenshot on WhatsApp.</small></div>
+<button class="btn-wa" onclick="placeOrder()">Checkout on WhatsApp</button>
+</div></div>
+
+<div class="modal" id="sellerModal"><div class="modal-content">
+<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Seller Central</h3><b onclick="closeModal('sellerModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
+<div class="form-group"><label>Shop Name:</label><input type="text" id="shopName"></div>
+<div class="form-group"><label>City & Country:</label><input type="text" id="shopCity"></div>
+<button class="btn-wa" onclick="registerSeller()">Register on WhatsApp</button>
+</div></div>
+
+<div class="modal" id="adminModal"><div class="modal-content">
+<div style="display:flex;justify-content:space-between;margin-bottom:10px"><h3>Admin Control</h3><b onclick="closeModal('adminModal')" style="cursor:pointer;font-size:22px">&times;</b></div>
+<div class="form-group"><label>Product Title:</label><input type="text" id="pName"></div>
+<div class="form-group"><label>Price (Rs.):</label><input type="number" id="pPrice"></div>
+<div class="form-group"><label>Category:</label><select id="pCat"><option value="Bajaur">Bajaur Special</option><option value="Electronics">Electronics</option><option value="Fashion">Fashion</option></select></div>
+<div class="form-group"><label>Product Photo:</label><input type="file" id="pImg" accept="image/*"></div>
+<button class="btn-wa" style="background:#131921" onclick="addNewProduct()">Publish Product Live</button>
+</div></div>
+
+<script>
+const adminWhatsApp="923020128212";let currentCat="all",cart=[];
+let defaultProducts=[
+{name:"Pure Bajaur Sidr Honey (1 Kg)",price:3500,old:4200,cat:"Bajaur",img:"https://placehold.co"},
+    
